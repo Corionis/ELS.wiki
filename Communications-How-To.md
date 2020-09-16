@@ -5,9 +5,6 @@ This discusses using the -r option.
 Communication follows the publisher/subscriber paradigm. The
 publisher sends content to the subscriber.
 
-## Changes From Original Code
- 1. Changed -t to -T ... be sure to update batch/script files
-
 ## Parameter Handling
 ### Authorization
 The publisher and subscriber automatically perform a complex
