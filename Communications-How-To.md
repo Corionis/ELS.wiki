@@ -1,4 +1,4 @@
-# ELS: Communications How-To
+# ELS : Communications How-To
 
 This discusses using the -r option.
 
