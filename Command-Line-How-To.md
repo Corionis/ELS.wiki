@@ -37,7 +37,7 @@ Options for short and long versions are case-sensitive.
  
  * -i | --export-items file : Export publisher collection as JSON to file
 
- * -r | --remote P|L|M|S|T : This is a remote session, see comm.md for details 
+ * -r | --remote P|L|M|S|T : This is a remote session, see [Communications How-To](Communications-How-To) for details 
 
 ### Parameters
 
