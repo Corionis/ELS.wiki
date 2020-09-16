@@ -1,4 +1,4 @@
-Entertainment Library Synchronizer is a media back-up tool that synchronizes
+ELS : Entertainment Library Synchronizer is a media back-up tool that synchronizes
 a set of hard drive(s) with another set of hard drive(s) where the locations
 of files are different on the two sets.
 
