@@ -1,6 +1,4 @@
-# ELS : Communications How-To
-
-This discusses using the -r option.
+This document discusses using the -r option.
 
 Communication follows the publisher/subscriber paradigm. The
 publisher sends content to the subscriber.
