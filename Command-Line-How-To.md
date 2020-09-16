@@ -1,5 +1,3 @@
-# ELS : Command-Line How-To
-
 ELS uses a publish/subscribe conceptual model. ELS compares
 one or more libraries from a media publisher with those on a 
 media subscriber. ELS can then synchronize the subscriber with
@@ -11,7 +9,7 @@ a wide variety of operations.
 ## Basic Command
 
 Once the JSON library files are created and validated a basic
-back-up operation requires a publisher and subscriber library or collection
+munge operation requires a publisher and subscriber library or collection
 files and a targets file that describes where each library's new items
 will be copied to the subscriber.
 
@@ -21,7 +19,7 @@ all the individual items in each library. Both are JSON files.
 A collection JSON file may be generated using the -i or --export-items option
 and specifying a publisher file.
 
-Collection data are required to perform a back-up. Generally the lowercase
+Collection data are required to perform a munge. Generally the lowercase
 variation of an option will cause the needed data to be dynamically generated
 at runtime. Whereas the uppercase variation will import the data from a file.
 
@@ -99,4 +97,4 @@ Log Levels: ALL, TRACE, DEBUG, INFO, WARN, ERROR, FATAL, and OFF.
 ### Rules
  * -e is only performed then it stops, so other options like -s or -m do not make sense
  * -i and -s together do not make sense
- * To perform a back-up operation -S/s, -P/p and -T/t are required.
+ * To perform a munge operation -S/s, -P/p and -T/t are required.
