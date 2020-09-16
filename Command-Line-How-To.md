@@ -1,5 +1,5 @@
 
-# ELS - Entertainment Library Synchronizer - Command-Line How-To
+# ELS - Command-Line How-To
 
 ELS uses a publish/subscribe conceptual model. ELS compares
 one or more libraries from a media publisher with those on a 
