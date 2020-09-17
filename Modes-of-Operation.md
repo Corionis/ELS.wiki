@@ -6,7 +6,7 @@ that device can be used. This includes NAS (Network Attached Storage) devices an
 cloud storage locations such as [DropBox](https://www.dropbox.com/features/cloud-storage)
 when the cloud drive is attached locally.
 
-ELS can also operate over a LAN or the Internet using two computers in a client/server
+ELS can also operate over a LAN or the Internet (-r option) using two computers in a client/server
 arrangement both running ELS. The server, or subscriber, system is the listener.
 The client, or publisher, system attaches to the listener. Therefore the subscriber-side
 ELS must be running before the publisher-side is started. All data communication is encrypted.
