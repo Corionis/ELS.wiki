@@ -9,4 +9,4 @@ Entertainment Library Synchronizer is distributed as a single Java jar file.
  * Java version 1.8 or greater.
 
 # Download
- * Latest build: [ELS.jar](../blob/master/deploy/ELS.jar)
+ * Latest build: [ELS.jar](../blob/master/deploy/ELS.jar?raw=true)
