@@ -18,11 +18,12 @@ do not have to match.
  * An interactive terminal is available for both publisher and subscriber.
  * Standard SFTP may interactively connect to ELS when in listener mode.
 
-|Wiki Page                                      |                                                      |
-|-----------------------------------------------|------------------------------------------------------|
-|[Command-Line How-To](Command-Line-How-To)     | Describes the various command-line options.          |
-|[Communications How-To](Communications-How-To) | Describes the use of ELS over a LAN or the Internet. |
-|[Downloads](Downloads)                         | Requirements and downloads.                          |
-|[Modes of Operation](Modes-of-Operation)       | Describes the two different ways to run ELS.         |
+|Wiki Page                                       |                                                      |
+|------------------------------------------------|------------------------------------------------------|
+|[Command-Line How-To](Command-Line-How-To)*     | Describes the various command-line options.          |
+|[Communications How-To](Communications-How-To)* | Describes the use of ELS over a LAN or the Internet. |
+|[Downloads](Downloads)                          | Requirements and downloads.                          |
+|[JSON Structure](JSON-Structure)*               | Structure and definition of library and target JSON  |
+|[Modes of Operation](Modes-of-Operation)        | Describes the two different ways to run ELS.         |
 
-ELS relies on a directory structure commonly used by home media systems such as Plex Media Server.
+[*] This information is also in artifacts/documents in the repository.
