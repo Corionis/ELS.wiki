@@ -10,7 +10,7 @@ do not have to match.
  * Supports any mix of storage devices of different sizes.
  * Will add new files to an existing movie or TV show if space is available.
  * Multiple targets may be defined for a given library, e.g. Movies. As one reaches the defined minimum
-   available space the next target will be used.
+   available space the next target will be used (automatic roll-over).
  * Optionally generates a What's New text file of what items were copied.
  * Optionally generates a Mismatches text file of the detailed differences between the publisher and subscriber.
  * Stand-alone and client/server modes of operation are supported.
