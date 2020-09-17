@@ -1,8 +1,22 @@
 ![ELS logo](https://github.com/GrokSoft/ELS/blob/master/artifacts/document/els-logo-98px.jpg)
 
-**ELS : Entertainment Library Synchronizer** is a media back-up tool that synchronizes
-a set of hard drive(s) with another set of hard drive(s) where the locations
-of files are different on the two sets. Hard drive combinations do not have to match.
+# ELS : Entertainment Library Synchronizer
+ELSE is a media back-up tool that synchronizes a set of hard drive(s) with another set of hard
+drive(s) where the locations of files are different on the two sets. Hard drive combinations
+do not have to match.
+
+## Features
+ * Handles movies, television shows with season subdirectories, musc with artists and albums, etc.
+ * Supports any mix of storage devices of different sizes.
+ * Will add new files to an existing movie or TV show if space is available.
+ * Multiple targets may be defined for a given library, e.g. Movies. As one reaches the defined minimum
+   available space the next target will be used.
+ * Optionally generates a What's New text file of what items were copied.
+ * Optionally generates a Mismatches text file of the detailed differences between the publisher and subscriber.
+ * Stand-alone and client/server modes of operation are supported.
+ * May be scheduled using the operating system's tool, e.g. Windows Task Scheduler or Linux cron.
+ * An interactive terminal is available for both publisher and subscriber.
+ * Standard SFTP may interactively connect to ELS when in listener mode.
 
 |Wiki Page                                      |                                                      |
 |-----------------------------------------------|------------------------------------------------------|
@@ -11,4 +25,4 @@ of files are different on the two sets. Hard drive combinations do not have to m
 |[Downloads](Downloads)                         | Requirements and downloads.                          |
 |[Modes of Operation](Modes-of-Operation)       | Describes the two different ways to run ELS.         |
 
-*More to come.*
+ELS relies on a directory structure commonly used by home media systems such as Plex Media Server.
