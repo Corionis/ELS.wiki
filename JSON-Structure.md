@@ -10,12 +10,11 @@ A "library" file lists the libraries only, a "collection" file also contains
 all the individual items in each library. Both are JSON files of the same
 format.
 
-A collection JSON file may be generated using the -i or --export-items option
-and specifying a publisher library file. ELS will automatically scan the
-libraries as needed at runtime so a collection file is not required to run it.
-However if a collection file is specified, as opposed to a library file, then only
-that data is used. This allows for generating a collection file then hand-adjusting
-what ELS will use.
+ELS will automatically scan the libraries as needed at runtime so a collection file
+is not required to run it. However if a collection file is specified, as opposed
+to a library file, then only that data is used. This allows for generating a collection
+file then hand-adjusting what ELS will use. A collection JSON file may be generated
+using the -i or --export-items option and specifying a publisher library file. 
 
 **IMPORTANT**: The JSON data here are example files with // comments. This is *NOT*
 valid JSON format and is used here for informational purposes. Don't copy 'n paste
