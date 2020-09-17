@@ -1,7 +1,9 @@
 This document discusses using the -r option.
 
 Communication follows the publisher/subscriber paradigm. The
-publisher sends content to the subscriber.
+publisher sends content to the subscriber. In this scenario
+the subscriber is the server-side and the publisher is the
+client-side.
 
 ## Parameter Handling
 ### Authorization
