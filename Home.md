@@ -1,6 +1,8 @@
+![ELS logo](https://github.com/GrokSoft/ELS/blob/master/artifacts/document/els-logo-98px.jpg)
+
 **ELS : Entertainment Library Synchronizer** is a media back-up tool that synchronizes
 a set of hard drive(s) with another set of hard drive(s) where the locations
-of files are different on the two sets.
+of files are different on the two sets. Hard drive combinations do not have to match.
 
 |Wiki Page                                      |                                                      |
 |-----------------------------------------------|------------------------------------------------------|
