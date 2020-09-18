@@ -1,4 +1,4 @@
-Entertainment Library Synchronizer is distributed as a single Java jar file.
+Entertainment Library Synchronizer is distributed as a single Java jar file, either complete with example JSON files and scripts or just the software.
 
 # Requirements
  * Media directory structure as described in these pages.
@@ -10,5 +10,18 @@ Entertainment Library Synchronizer is distributed as a single Java jar file.
  * Two computers are required to use remote communications with the -r option.
    * The two computers do not need to be running the same operating system.
 
-# Download
- * Latest build: [ELS.jar](../blob/master/deploy/ELS.jar?raw=true)
+# Downloads
+ * Latest build, software only: [ELS.jar](../blob/master/deploy/ELS.jar?raw=true)
+ * Latest build, with examples: [ELS-complete.zip](../blob/master/deploy/ELS-complete.zip?raw=true)
+
+# Installation
+It is recommended to start with the ELS-complete.zip. These instructions are based on that.
+
+ 1. Download ELS-complete.zip.
+ 2. Create a directory to hold the contents of the zip file.
+ 3. Unpack ELS-complete.zip into that directory.
+ 4. Edit the files in the meta directory for your publisher and subscriber and subscriber targets.
+ 5. Run the appropriate dryrun or backup script.
+
+ELS has many options that may be used in different combinations. Only a
+few are shown in the example files.
