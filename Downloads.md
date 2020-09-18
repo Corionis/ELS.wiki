@@ -21,7 +21,7 @@ It is recommended to start with the ELS-complete.zip. These instructions are bas
  2. Create a directory to hold the contents of the zip file.
  3. Unpack ELS-complete.zip into that directory.
  4. Edit the files in the meta directory for your publisher and subscriber and subscriber targets.
- 5. Run the appropriate dryrun or backup script.
+ 5. Run the appropriate dryrun or backup script for Windows or Linux/Apple.
 
 ELS has many options that may be used in different combinations. Only a
 few are shown in the example files.
