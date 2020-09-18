@@ -30,8 +30,11 @@ It is recommended to start with the ELS-complete.zip. These instructions are bas
  2. Create a directory to hold the contents of the zip file.
  3. Unpack ELS-complete.zip into that directory.
  4. Edit the files in the meta directory for your publisher and subscriber and subscriber targets.
- 5. Run the appropriate dryrun or backup script for Windows or Linux (Apple).
- 6. Explore the other options and possibilities!
+    1. Be sure to change the key UUID.
+ 5. Edit the appropriate scripts.
+    1. Be sure to change all --auth password parameters.
+ 6. Run the appropriate dryrun or backup script for Windows or Linux (Apple).
+ 7. Explore the other options and possibilities!
 
 ELS has many options that may be used in different combinations. Only a
 few are shown in the example files.
