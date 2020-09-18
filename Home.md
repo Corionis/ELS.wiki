@@ -1,4 +1,4 @@
-![ELS logo](https://github.com/GrokSoft/ELS/blob/master/artifacts/document/els-logo-98px.jpg)
+![ELS logo](https://github.com/GrokSoft/ELS/blob/master/artifacts/images/els-logo-98px.jpg)
 
 # ELS : Entertainment Library Synchronizer
 ELSE is a media back-up tool that synchronizes a set of hard drive(s) with another set of hard
