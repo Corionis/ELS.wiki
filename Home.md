@@ -22,7 +22,7 @@ do not have to match.
 |------------------------------------------------|------------------------------------------------------|
 |[Command-Line How-To](Command-Line-How-To)*     | Describes the various command-line options.          |
 |[Communications How-To](Communications-How-To)* | Describes the use of ELS over a LAN or the Internet. |
-|[Developer Notes](Developer)*                   | Notes for developers extended or modifying ELS.      |
+|[Developer Notes](Developer-Notes)*             | Notes for developers extended or modifying ELS.      |
 |[Downloads](Downloads)                          | Requirements and downloads.                          |
 |[JSON Structure](JSON-Structure)*               | Structure and definition of library and target JSON  |
 |[Modes of Operation](Modes-of-Operation)        | Describes the two different ways to run ELS.         |
