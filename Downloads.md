@@ -33,8 +33,9 @@ It is recommended to start with the ELS-complete.zip. These instructions are bas
     1. Be sure to change the key UUID.
  5. Edit the appropriate scripts.
     1. Be sure to change all --auth password parameters.
- 6. Run the appropriate dryrun or backup script for Windows or Linux (Apple).
- 7. Explore the other options and possibilities!
+ 6. For a remote connection copy the entire ELS directory to the other computer and reverse the meta publish and subscriber files.
+ 7. Run the appropriate dryrun or backup script for Windows or Linux (Apple).
+ 8. Explore the other options and possibilities!
 
 ELS has many options that may be used in different combinations. Only a
 few are shown in the example files.
