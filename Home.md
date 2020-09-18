@@ -26,4 +26,4 @@ do not have to match.
 |[JSON Structure](JSON-Structure)*               | Structure and definition of library and target JSON  |
 |[Modes of Operation](Modes-of-Operation)        | Describes the two different ways to run ELS.         |
 
-[*] This information is also in artifacts/documents in the repository.
+[*] *This information is also in artifacts/documents in the repository.*
