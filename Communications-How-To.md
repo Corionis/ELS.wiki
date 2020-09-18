@@ -1,7 +1,7 @@
 This document discusses using the -r option.
 
 This approach may be used to synchronize a media library over
-and LAN or the Internet. All data traffic is encrypted. 
+a LAN or the Internet. All data traffic is encrypted. 
 
 Communication follows the publisher/subscriber paradigm. The
 publisher sends content to the subscriber. In this scenario
@@ -98,6 +98,11 @@ support communications. Some are optional.
     terminal connection is allowed
  5. key : A formatted universally unique ID (UUID), e.g. "025e2ddb-942a-4206-8458-902a87e42e62"
 
+Caution: Be sure DNS resolves a hostname correctly to ensure the correct
+IP address is used for both outgoing connections and incoming listeners.
+For example, be sure a listener is not listening on localhost 127.0.0.1
+when a LAN or Internet connection is desired - the connection will fail.
+
 ### Port Numbers and Servers
 Two servers are started for each session, one for commands using STTY
 and one for transferring files using SFTP. For -r L + -r T a second set
@@ -109,6 +114,23 @@ port is used for STTY and 30001 is used for SFTP.
 
 If it is a -r L + -r T publisher/subscriber session then the extra
 STTY is 30002 and its SFTP on 30003.
+
+### Network Address Translation (NAT)
+The optional "listen" parameter supports using NAT or port forwarding
+from an Internet router or gateway to a computer on its LAN.
+
+The "host" parameter would be defined as the outside Internet IP address
+or DNS name that routes incoming requests from a publisher to the computer
+defined by the "listen" parameters where ELS is running -r L or -r S.
+
+If the "listen" parameter is not defined "host" is used for the listener
+IP address and port.
+
+### Firewall Rules
+ELS uses two TCP ports, one each for STTY and SFTP. The STTY port
+is the port defined in the parameters, the SFTP port is that + 1.
+All port numbers must be > 1024, and > 20000 is recommended. The
+maximum port number is 65533.
 
 ### Alternate Access using SFTP
 When either a subscriber -r S listener or publisher -r L listener is
