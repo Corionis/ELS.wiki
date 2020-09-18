@@ -10,9 +10,18 @@ Entertainment Library Synchronizer is distributed as a single Java jar file, eit
  * Two computers are required to use remote communications with the -r option.
    * The two computers do not need to be running the same operating system.
 
+# Disclaimer
+Any software downloaded from this site is free and without warranty or guarantee of any kind expressed or implied. The software may not work or serve any intended or particular purpose. Use at your own risk. If you break it you own both parts.
+
 # Downloads
+The current version of ELS is: **2.0.1.**
+
  * Latest build, software only: [ELS.jar](../blob/master/deploy/ELS.jar?raw=true)
  * Latest build, with examples: [ELS-complete.zip](../blob/master/deploy/ELS-complete.zip?raw=true)
+
+NOTE: ELS has been tested on Windows and Linux, but has not been tested on Apple. Efforts have been
+made in the code to accommodate Apple Macintosh. Testing and feedback are requested. *__BE WARNED:__ it
+may not work.*
 
 # Installation
 It is recommended to start with the ELS-complete.zip. These instructions are based on that.
@@ -21,7 +30,8 @@ It is recommended to start with the ELS-complete.zip. These instructions are bas
  2. Create a directory to hold the contents of the zip file.
  3. Unpack ELS-complete.zip into that directory.
  4. Edit the files in the meta directory for your publisher and subscriber and subscriber targets.
- 5. Run the appropriate dryrun or backup script for Windows or Linux/Apple.
+ 5. Run the appropriate dryrun or backup script for Windows or Linux (Apple).
+ 6. Explore the other options and possibilities!
 
 ELS has many options that may be used in different combinations. Only a
 few are shown in the example files.
