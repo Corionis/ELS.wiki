@@ -34,7 +34,7 @@ For publisher and subscriber library JSON files:
         "terminal_allowed": "true",                     // allow interactive access true/false
         "key": "f9bd7a64-f8a7-11ea-adc1-0242ac120002",  // UUID unique to each publisher and subscriber
         "case_sensitive": false,                        // perform case-sensitive comparisons
-        "ignore_patterns": [                            // one or more filenames to ignore/skip
+        "ignore_patterns": [                            // one or more filenames to ignore/skip,
             "desktop.ini",                              //   separated by commas
             "Thumbs.db"
         ],
@@ -42,7 +42,7 @@ For publisher and subscriber library JSON files:
             {
                 "name": "Movies",                       // library name, much match in publisher and subscriber
                 "sources": [                            // required literal
-                    "C:/media/MyMovies",                // absolute or relative path
+                    "C:/media/MyMovies",                // absolute or relative path,
                     "D:/media/MoreMovies",              //   paths are relative to location of ELS.jar
                     "E:/MoreNewMovies"
                 ]
