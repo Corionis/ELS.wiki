@@ -26,14 +26,16 @@ may not work.*
 # Installation
 It is recommended to start with the ELS-complete.zip. These instructions are based on that.
 
- 1. Download ELS-complete.zip.
+ 1. Download [ELS-complete.zip](../blob/master/deploy/ELS-complete.zip?raw=true).
  2. Create a directory to hold the contents of the zip file.
  3. Unpack ELS-complete.zip into that directory.
- 4. Edit the files in the meta directory for your publisher and subscriber and their targets.
+ 4. Edit the files in the meta directory for your publisher, subscriber and targets.
     1. Be sure to change the key UUID.
- 5. Edit the appropriate scripts.
-    1. Be sure to change all --auth password parameters.
- 6. On Linux (Apple) make the scripts executable:  chmod 750 *.sh
+    2. Describe each library and its sources.
+    3. See the [JSON Structure](../JSON-Structure) wiki page for details.
+ 5. Edit the publish-listener script.
+    1. Change the *password* value of the "--auth" parameter used by the built-in interactive terminal (-r M or -r T) for authorized commands.
+ 6. On Linux (Apple) make the scripts executable:  ```chmod 750 *.sh```
  7. For a remote connection copy the entire ELS directory to the subscriber computer.
     1. Publisher-side runs publisher scripts.
     2. Subscriber-side runs subscriber scripts.
