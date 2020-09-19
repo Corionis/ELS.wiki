@@ -29,15 +29,16 @@ It is recommended to start with the ELS-complete.zip. These instructions are bas
  1. Download ELS-complete.zip.
  2. Create a directory to hold the contents of the zip file.
  3. Unpack ELS-complete.zip into that directory.
- 4. Edit the files in the meta directory for your publisher and subscriber and subscriber targets.
+ 4. Edit the files in the meta directory for your publisher and subscriber and their targets.
     1. Be sure to change the key UUID.
  5. Edit the appropriate scripts.
     1. Be sure to change all --auth password parameters.
- 6. For a remote connection copy the entire ELS directory to the subscriber computer.
+ 6. On Linux (Apple) make the scripts executable:  chmod 750 *.sh
+ 7. For a remote connection copy the entire ELS directory to the subscriber computer.
     1. Publisher-side runs publisher scripts.
     2. Subscriber-side runs subscriber scripts.
- 7. Run the appropriate dryrun or backup script for Windows or Linux (Apple).
- 8. Explore the other options and possibilities!
+ 8. Run the appropriate dryrun or backup script for Windows or Linux (Apple).
+ 9. Explore the other options and possibilities!
 
 ELS has many options that may be used in different combinations. Only a
 few are shown in the example files.
