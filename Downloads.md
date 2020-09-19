@@ -33,8 +33,8 @@ It is recommended to start with the ELS-complete.zip. These instructions are bas
     1. Be sure to change the key UUID.
     2. Describe each library and its sources.
     3. See the [JSON Structure](../JSON-Structure) wiki page for details.
- 5. Edit the publish-listener script.
-    1. Change the *password* value of the "--auth" parameter used by the built-in interactive terminal (-r M or -r T) for authorized commands.
+ 5. Edit the listener scripts.
+    1. Change the *password* value of the "--authorize" parameter used by the built-in interactive terminal (-r M or -r T) for authorized commands.
  6. On Linux (Apple) make the scripts executable:  ```chmod 750 *.sh```
  7. For a remote connection copy the entire ELS directory to the subscriber computer.
     1. Publisher-side runs publisher scripts.
