@@ -81,7 +81,7 @@ For targets JSON file:
         "description": "My Subscriber Targets",         // anything useful
         "storage": [                                    // required literal
             {
-                "name": "Movies",                       // library name, much match in subscriber                                                      
+                "name": "Movies",                       // library name, much match in subscriber
                 "minimum": "50mb",                      // minimum space in kb, mb, gb, or tb
                 "locations": [                          // required literal
                     "D:/media/MoreMovies",              // absolute or relative path
