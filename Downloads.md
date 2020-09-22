@@ -36,7 +36,7 @@ It is recommended to start with the ELS-complete.zip. These instructions are bas
  4. Edit the listener scripts.
     1. Change the *password* value of the "--authorize" parameter used by the built-in interactive terminal (-r M or -r T).
        1. The --authorize value is used interactively with the "auth" command to enable access to authorized commands.
- 5. On Linux (Apple) make the scripts executable:  ```chmod 750 *.sh```
+ 5. On Linux (Apple) make the .sh bash scripts executable:  ```chmod 750 *.sh```
  6. For a remote connection copy the entire ELS directory to the subscriber computer.
     1. Publisher-side runs publisher scripts.
     2. Subscriber-side runs subscriber scripts.
