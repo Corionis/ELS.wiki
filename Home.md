@@ -24,5 +24,6 @@ do not have to match.
 |[Communications How-To](Communications-How-To)  | Describes the use of ELS over a LAN or the Internet. |
 |[Developer Notes](Developer-Notes)              | Notes for developers extended or modifying ELS.      |
 |[Downloads](Downloads)                          | Requirements and downloads.                          |
+|[ELS Plex Generator Utility](ELS-Plex-Generator-Utility)                    | Add-on utility for Plex Media Server.                 |
 |[JSON Structure](JSON-Structure)                | Structure and definition of library and target JSON  |
 |[Modes of Operation](Modes-of-Operation)        | Describes the two different ways to run ELS.         |
