@@ -99,4 +99,4 @@ Log Levels: ALL, TRACE, DEBUG, INFO, WARN, ERROR, FATAL, and OFF.
 ### Rules
  * -e is only performed then it stops, so other options like -s or -m do not make sense
  * -i and -s together do not make sense
- * To perform a munge operation -S/s, -P/p and -T/t are required.
+ * To perform a synchronization operation -S/s, -P/p and -T/t are required.
