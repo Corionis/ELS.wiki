@@ -152,7 +152,7 @@ with the GUI displaying correctly on some systems. This is due to the RDP
 color depth and it not caused by Java or ELS.
 
 Solution: In RDP go to the Options, then the Display tab. Change the color
-depth to 16-bit instead of 32-bit.
+depth to ***16-bit*** instead of 32-bit.
 
 ### Look 'n Feel
 The Java Look 'n Feel used by default depends on the operating system
