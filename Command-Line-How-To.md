@@ -1,177 +1,105 @@
-This document discusses using the -r option.
+ELS uses a publish/subscribe conceptual model. ELS compares
+one or more libraries from a media publisher with those on a 
+media subscriber. ELS can then synchronize the subscriber with
+the publisher.
 
-This approach may be used to synchronize a media library over
-a LAN or the Internet. All data traffic is encrypted. 
+ELS has many options and ways of combining those options to perform
+a wide variety of operations.
 
-Communication follows the publisher/subscriber paradigm. The
-publisher sends content to the subscriber. In this scenario
-the subscriber is the server-side and the publisher is the
-client-side.
+## Basic Command
 
-## Parameter Handling
-### Authorization
-The publisher and subscriber automatically perform a complex
-"handshake" when a new connection is initiated. That includes
-comparing library keys and other things. So no manual "login"
-is required.
+Once the JSON library files are created and validated a basic
+munge operation requires a publisher and subscriber library or collection
+files and a targets file that describes where each library's new items
+will be copied to the subscriber.
 
-However, to access more sensitive commands 
-an Authorized mode is used. Using the command "auth [password]"
-where the password is the one used with the -a option when the
-listener-side was executed. See the -a option in the How-To.
+A "library" file lists the libraries only, a "collection" file also contains
+all the individual items in each library. Both are JSON files.
 
-### Remote modes
-```
-  -r L = pub-listener       // publish listener for -r T
-  -r M = pub-manual         // publisher stty manual terminal connect to -r S
-  -r P = remote-publish     // automated publish process to -r S
+A collection JSON file may be generated using the -i or --export-items option
+and specifying a publisher file.
 
-  -r S = sub-listener       // subscriber listener for -r P|M
-  -r T = sub-terminal       // subscriber stty manual terminal connect to -r L
-  
-  The mode letter is case-insensitive.
-```
+Collection data are required to perform a munge. Generally the lowercase
+variation of an option will cause the needed data to be dynamically generated
+at runtime. Whereas the uppercase variation will import the data from a file.
 
-## Commands
-Manual terminal commands:
+## Command Line Options
 
- 1. auth [password] = access Authorized commands
- 2. collection = get collection data from remote
- 3. space [location] = free space at location on remote
- 4. targets = get targets file from remote
- 5. help
- 6. logout = exit current level
- 7. bye, exit, quit = disconnect
+Options for short and long versions are case-sensitive.
 
-Manual terminal to subscriber (-r S and -r M) "authorized" commands:
- 1. status = server and console status information
+### Actions
 
-Manual terminal to publisher (-r L and -r T) "authorized" commands:
- 1. status = server and console status information
- 2. find [text] = search collection for all matching text, use 
- collection command to refresh
- 3. get [text] = like find but offers the option to get/copy the
- listed items in overwrite mode
+ * -D | --dry-run : Do everything except actually copy
+ 
+ * -e | --export-text file : Export publisher collection as text to file 
+ 
+ * -i | --export-items file : Export publisher collection as JSON to file
 
-### When the -r P|S "Remote" option is used:
+ * -r | --remote P|L|M|S|T : This is a remote session, see [Communications How-To](Communications-How-To) for details 
 
- 1. For the Publisher (-r P):
-    1. -p causes the Publisher to dynamically generate new JSON data
-    2. -P the Publisher will import a local JSON collection file
-    3. -s causes the Publisher to import a local JSON library file
-       for site-related data then request the subscriber's -i JSON
-       collection data
-    4. -S the Publisher will import a local JSON collection file
-    5. -t causes the Publisher to request the subscriber's -T targets file
-    6. -T the Publisher will import a subscriber JSON targets file
+### Parameters
 
- 2. For the Subscriber (-r S):
-    1. -p and -P are equivalent; only site-related data is used
-    2. -s causes the Subscriber to load a JSON libraries file,
-       then will do a full scan for the collection
-    3. -S the Subscriber will import a local JSON collection file
-       and will FORCE the publisher to take that JSON export file
-       when a connection is made by the publisher
-    4. -t the Subscriber will import a subscriber JSON targets file
-    5. -T causes the Subscriber to FORCE the publisher to take a new
-       subscriber's -T targets file
+ * -a | --authorize password : The password required to access Authorized mode
+      when allowing -r remote clientStty manual access
 
- 3. The combination of behavior changes when using -r cause and require
-    the Process.munge() method to start with a complete collection
-    file. Therefore mid-back-up scans are not done on the subscribe-side. 
+ * -c | --console-level level : Console logging level, default debug
+ 
+ * -d | --debug-level level : File logging level, default info.
+      Levels= off, fatal, error, warn, info, debug, trace, all.
+      If level = info then Java method and line number are not added.
+ 
+ * -f | --log-file file : Log file, default ELS.log in directory where "run" is executed
+ 
+ * -k | --keep : Keep els.json files, default is to delete them as they are processed.
+      Not implemented yet.
 
-## Configuration
-Some items are required in the JSON library file configuration to
-support communications. Some are optional.
+  * -l | --library libraryname : Publisher library to process, default all.
+      This option may be specified more than once for each desired library.
+ 
+ * -m | --mismatches file : Mismatches output file (differences)
 
- 1. host : The hostname:port to connect to for outgoing connections,
-    e.g. mybox.home.com:29900. If a port is not specified 50271 is
-    used as the BASE port number. An IP address may be used instead
-    of a hostname.
- 2. listen : Optional. If specified the hostname:port to listen for
-    incoming connections as a listen, e.g. mybox.home.com:30000.
-    If a port is not specified 50271 is used as the BASE port number. 
-    An IP address may be used instead of a hostname. If not specified
-    the "host" value will be used.
- 3. flavor : The flavor of operating system: windows, linux or apple (only)
- 4. terminal_allowed : true or false (only). If an interactive manual
-    terminal connection is allowed
- 5. key : A formatted universally unique ID (UUID), e.g. "025e2ddb-942a-4206-8458-902a87e42e62"
+ * -n | --whatsnew file : What's New output file
 
-Caution: Be sure DNS resolves a hostname correctly to ensure the correct
-IP address is used for both outgoing connections and incoming listeners.
-For example, be sure a listener is not listening on localhost 127.0.0.1
-when a LAN or Internet connection is desired - the connection will fail.
+ * -N | --whatsnew-all file : What's New output file showing all new items
 
-### Port Numbers and Servers
-Two servers are started for each session, one for commands using STTY
-and one for transferring files using SFTP. For -r L + -r T a second set
-of servers is started on the subscriber end.
+ * -o | --overwrite : Overwrite any existing files instead of resuming an remote transfer.
+      This option only applies to remote sessions. Local operation always overwrites.
 
-The port numbers are sequential starting with the port specified in the
-"host" and "listen" parameters. For example if the site is mybox.home.com:30000 that
-port is used for STTY and 30001 is used for SFTP.
+ * -p | --publisher-libraries file : Publisher JSON libraries file
+ 
+ * -P | --publisher-collection file : Publisher JSON collection items file
 
-If it is a -r L + -r T publisher/subscriber session then the extra
-STTY is 30002 and its SFTP on 30003.
+ * -s | --subscriber-libraries file : Subscriber JSON libraries file
+ 
+ * -S | --subscriber-collection file : Subscriber JSON collection items file
+ 
+ * -t | --targets file : Targets filename, see Notes
+ 
+ * -T | --force-targets file : Targets import filename, see Notes
+ 
+ * -v | --validate : Validate/verify publisher library or collection file
 
-### Network Address Translation (NAT)
-The optional "listen" parameter supports using NAT or port forwarding
-from an Internet router or gateway to a computer on its LAN.
 
-The "host" parameter would be defined as the outside Internet IP address
-or DNS name that routes incoming requests from a publisher to the computer
-defined by the "listen" parameters where ELS is running -r L or -r S.
+### Notes
 
-If the "listen" parameter is not defined "host" is used for the listener
-IP address and port.
+The -e export paths option lists each individual file in the desired
+libraries. But that data is not used by any other operation. It is 
+intended for visual information and possibly comparison with another
+similar file.
 
-### Firewall Rules
-ELS uses two TCP ports, one each for STTY and SFTP. The STTY port
-is the port defined in the parameters, the SFTP port is that +1.
-All port numbers must be > 1024, and > 20000 is recommended. The
-maximum port number is 65533.
+The -e and -i options require either -p or -P option. Also -e and -i do
+immediate scans based on configuration. 
 
-### Alternate Access using SFTP
-When either a subscriber -r S listener or publisher -r L listener is
-running it may also be accessed using a standard SFTP client such as
-FileZilla.
+The -k option applies to the Provider. Subscriber els.json files are not
+involved in a run.
 
-The protocol is SFTP, the user name is connecting-end's (-r M or -r T)
-UUID key, and the password is the server-end's (-r S or -r L) UUID key.
+The -t and -T options are equivalent unless the -r option is enabled. Then
+-T will use a local file and -t will request the targets file from
+the subscriber.
 
-## Manual/Terminal
+Log Levels: ALL, TRACE, DEBUG, INFO, WARN, ERROR, FATAL, and OFF.
 
-### Interactive Sessions
-The publisher (-p M) and subscriber (-p T) command-line terminals have
-commands for interacting with the ELS STTY server.
-
-### Remote Desktop (RDP) Access to Linux Systems
-If you are accessing a Linux media system with RDP there have been issues
-with the GUI displaying correctly on some systems. This is due to the RDP
-color depth and it not caused by Java or ELS.
-
-Solution: In RDP go to the Options, then the Display tab. Change the color
-depth to 16-bit instead of 32-bit.
-
-### Look 'n Feel
-The Java Look 'n Feel used by default depends on the operating system
-Java is installed on, Windows, Linux or Macintosh.
-
-The default Look 'n Feel can be overridden by adding an argument to
-the Java command line to -D define the desired value.
-
-Valid values, depending on the operating system, are:
- * Linux : -Dswing.defaultlaf=com.sun.java.swing.plaf.gtk.GTKLookAndFeel
- * Windows : -Dswing.defaultlaf=com.sun.java.swing.plaf.windows.WindowsLookAndFeel
- * Any : -Dswing.defaultlaf=com.sun.java.swing.plaf.motif.MotifLookAndFeel
- * Any : -Dswing.defaultlaf=com.sun.java.swing.plaf.metal.MetalLookAndFeel
-
-## Linux - Caution!
-On Linux-based system ELS should be executed as the user that owns the
-media to ensure the ownership and permissions of copied content have
-the appropriate attributes.
-
-In addition, it is not possible to login as 'root' then sudo ELS in
--r M (manual) or -r T (terminal) modes because the program will not
-have the necessary permissions to open the display.
+### Rules
+ * -e is only performed then it stops, so other options like -s or -m do not make sense
+ * -i and -s together do not make sense
+ * To perform a munge operation -S/s, -P/p and -T/t are required.
