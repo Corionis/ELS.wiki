@@ -16,8 +16,8 @@ do not have to match.
  * Stand-alone and client/server modes of operation are supported.
  * May be scheduled using the operating system's tool, e.g. Windows Task Scheduler or Linux cron.
  * An interactive terminal is available for both publisher and subscriber.
- * Runs on Windows, Linux and Mac.
  * Standard SFTP may interactively connect to ELS when in listener mode.
+ * Runs on Windows, Linux and Mac.
 
 |Wiki Page                                       |                                                      |
 |------------------------------------------------|------------------------------------------------------|
