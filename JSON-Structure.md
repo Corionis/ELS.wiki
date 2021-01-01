@@ -77,7 +77,7 @@ For publisher and subscriber library JSON files:
  4. The flavor element may only be: apple, linux, or windows.
     1. Flavor is defined instead of being "discovered" so it may be forced.
  5. The terminal_allowed can disable interactive access. However, a complex automatic handshake is done so it is relatively safe.
- 6. The key element ***must be unique*** for each publisher and subscriber. It is a version-1 UUID, is below.
+ 6. The key element ***must be unique*** for each publisher and subscriber. It is a version-1 UUID, see below.
  7. The case_sensitive element controls the type of comparison that is done between publisher and subscriber content.
  8. ignore_patterns and renaming sections are optional.
     1. ignore_patterns and renaming 'from' support regular expressions, see [Regular Expressions](Regular-Expressions).
