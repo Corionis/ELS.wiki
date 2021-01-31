@@ -18,6 +18,10 @@ Entertainment Library Synchronizer is distributed as a single Java jar file, eit
 
 Any software downloaded from this site is free and without warranty or guarantee of any kind expressed or implied. The software may not work or serve any intended or particular purpose. Use at your own risk. If you break it you own both parts.
 
+# Privacy
+
+ELS does not collect or send any data of any kind to anyone. It is a tool under your control and nothing more. Review the code.
+
 # Downloads
 The current version of ELS is: **2.1.2.**
 
