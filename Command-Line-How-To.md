@@ -103,7 +103,8 @@ files have been specified.
       ELS is executed
  
  * -l | --library [libraryname] : Library to process, if not specified process
-      all libraries. This option may be specified more than once
+      all libraries. Applies to publisher-side only. This option may be specified 
+      more than once
  
  * -m | --mismatches [file] : Mismatches list of differences output text file
 
@@ -209,3 +210,4 @@ the appropriate attributes.
 In addition, it is not possible to login as 'root' then sudo ELS in
 -r M (manual) or -r T (terminal) modes because the program will not
 have the necessary permissions to open the display.
+
