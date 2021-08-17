@@ -1,14 +1,13 @@
-![ELS logo](https://github.com/GrokSoft/ELS/blob/master/artifacts/images/els-logo-98px.jpg)
+![ELS logo](https://github.com/GrokSoft/ELS/blob/master/artifacts/images/els-logo-98px.png)
 
 # ELS : Entertainment Library Synchronizer
 
-Entertainment Library Synchronizer (ELS) is a back-up tool for home 
-media systems. ELS views media spanning multiple hard drives the same 
-way modern media systems do - on a logical library basis, such as movies 
-or TV shows. ELS combines the content for each library and performs name 
-comparisons to determine what needs to be backed-up. The exact location 
-of files in each library do not have to match on the back-up allowing 
-a media library to grow "organically". 
+Entertainment Library Synchronizer (ELS) is a backup tool for home
+media systems. ELS views media spanning multiple hard drives the same
+way modern media systems do - on a logical library basis such as movies
+or TV shows. ELS combines the content of each library to determine what
+needs to be backed-up. The exact location of files in each library do not
+have to match on the back-up allowing a media library to grow "organically".
 
 ## Features
 
@@ -34,7 +33,7 @@ a unique directory within a library directory.
 
 For example:
 
-![library directory structure](https://github.com/GrokSoft/ELS/blob/master/artifacts/images/library-directory.jpg "Library directory")
+![library directory structure](artifacts/images/library-directory.jpg "Library directory")
 
 ## Scenarios
 
@@ -57,6 +56,8 @@ ELS can be used in a variety of ways. Some ideas are:
 |[Developer Notes](Developer-Notes)              | Notes for developers extending or modifying ELS.      |
 |[Downloads](Downloads)                          | Requirements and downloads.                          |
 |[ELS Plex Generator Utility](ELS-Plex-Generator-Utility)                    | Add-on utility for [Plex Media Server](https://www.plex.tv).                 |
+|[Hints](Hints)                                  | Hints to coordinate manual changes.                  |
 |[JSON Structure](JSON-Structure)                | Structure and definition of library and target JSON  |
 |[Modes of Operation](Modes-of-Operation)        | Describes the two different ways to run ELS.         |
 |[Regular Expressions](Regular-Expressions)      | Details of supported pattern matching.               |
+|[Version Changes](version-changes)              | List of changes.                                     |
