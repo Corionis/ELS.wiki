@@ -1,3 +1,5 @@
+Hints are a new feature beginning with ELS 3.0.0.
+
 While curating a media collection files and directories are renamed, moved and
 deleted. To avoid unnecessary copies and duplicates on back-ups a mechanism is
 needed to coordinate manual changes.
