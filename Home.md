@@ -37,7 +37,7 @@ a unique directory within a library directory.
 
 For example:
 
-![library directory structure](artifacts/images/library-directory.jpg "Library directory")
+![library directory structure](/GrokSoft/ELS/blob/master/artifacts/images/library-directory.jpg "Library directory")
 
 ## Scenarios
 
