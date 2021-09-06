@@ -34,7 +34,7 @@ This JSON file is used to define:
 ### Notes
 
  * The file is the same format as publisher and subscriber JSON files. The communications
-   parameters are the same as described in [Communications](communications).
+   parameters are the same as described in [Communications](Communications-How-To).
 
  * Things like terminal_allowed, ignore_patterns, renaming are ignored and not needed.
    * A terminal to the Hint Status Server is never allowed.
