@@ -1,4 +1,4 @@
-![ELS logo](https://github.com/GrokSoft/ELS/blob/master/artifacts/images/els-logo-98px.png)
+![ELS logo](https://github.com/Corionis/ELS/blob/master/artifacts/images/els-logo-98px.png)
 
 # ELS : Entertainment Library Synchronizer
 
@@ -37,7 +37,7 @@ a unique directory within a library directory.
 
 For example:
 
-![library directory structure](/GrokSoft/ELS/blob/master/artifacts/images/library-directory.jpg "Library directory")
+![library directory structure](/Corionis/ELS/blob/master/artifacts/images/library-directory.jpg "Library directory")
 
 ## Scenarios
 
