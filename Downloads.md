@@ -54,7 +54,7 @@ We recommend starting with the ELS-complete.zip. These instructions are based on
 
 An add-on tool is available to generate a basic ELS JSON file from a
 [Plex Media Server](https://www.plex.tv), see the [ELS Plex
-Generator](https://github.com/GrokSoft/ELS-Plex-Generator). ELS
+Generator](https://github.com/Corionis/ELS-Plex-Generator). ELS
 supports any modern media system that uses the same directory structure.
 
 ELS has many options that may be used in different combinations. Only a
