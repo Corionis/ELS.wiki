@@ -1,13 +1,31 @@
-ELS is written in Java version 1.8 and supporting libraries. The resulting jar
-is completely self-contained. ELS runs on any version 1.8 or newer of either Oracle
-Java or the OpenJDK.
+ELS is written for Java version 19+.
+The resulting jar is completely self-contained. ELS runs on any version 19 or newer of 
+either Oracle Java or the OpenJDK. The distribution files in deploy/ contain an embedded
+JRE from the [OpenJDK Project](https://wiki.openjdk.org/display/jdk8u).
 
-ELS was developed using [JetBrains Intellij IDEA](https://www.jetbrains.com/idea/). Eclipse
+ELS is developed using [JetBrains Intellij IDEA](https://www.jetbrains.com/idea). Eclipse and Netbeans
 users can adapt the project easily.
 
+Built using:
+  - JetBrains IntelliJ IDE, https://www.jetbrains.com/idea/
+  - JFormDesigner, https://www.formdev.com/jformdesigner/doc/
+  - Actual Installer, for the Windows installer, https://www.actualinstaller.com/
+  - appbundler, Ant task for the MacOS .app, https://github.com/TheInfiniteKind/appbundler
+  - DMG Canvas, for the MacOS DMG, https://www.araelium.com/dmgcanvas
+
+With open source components from FormDev:
+  - FlatLaf look 'n feel, https://www.formdev.com/flatlaf/
+  - https://github.com/JFormDesigner/FlatLaf
+
+See also:
+ - https://github.com/JFormDesigner/FlatLaf/tree/main/flatlaf-extras
+ - https://github.com/JFormDesigner/svgSalamander
+
 In the interest of readability and extensibility some portions of ELS are written-out in "long hand" code.
-Heavy abstration and terse "denso-code" have been avoided, while other areas are
-more object-oriented.
+Heavy abstraction and terse "denso-code" have been avoided, while other areas are
+more object-oriented. To that end many data elements do not have one or more layers
+of getters and setters. Instead the longer, direct, more descriptive and readable, 
+approach has been used (right or wrong).
 
 The SFTP client is implemented using [Jsch : Java Secure Channel](http://www.jcraft.com/jsch/).
 
@@ -22,15 +40,104 @@ supported by the installed Java VM is used by default. The LnF used may be chang
 Communications How-To for details.
 
 All remote communication is encrypted. Remote being not on the local computer where two
-systems are being used.
+systems running ELS are being used.
 
 The mock directory contains pre-set publisher and subscriber collections and hint files
 to support testing and provide a completely self-contained development and test environment.
-The mock/scripts/linux/ directory has many scripts to perform application-level tests.
+The mock/scripts/ directory has many scripts to perform application-level tests.
 
 These scripts show many of the various ways ELS may be executed using different combinations
 of options. See the **README** in that directory for more information and a description of 
 the testing sequence.
 
-For IntelliJ users several run/debug configurations have been added that match the scripts in
-the mock/scripts/linux/ directory organized in the same way and use the same mock/ data.
+For IntelliJ users several run/debug configurations have been added that generally match the scripts in
+the mock/scripts/ directory organized in the same way and use the same mock/ data.
+
+
+## Jump Start / Demo
+
+ELS is made up of several sub-projects, see https://github.com/Corionis
+
+### Using a clone of the ELS GitHub repository:
+
+Unpack the artifacts/stage/rt-archives/ files into the desired matching linux, macos
+and/or windows stage directory.
+
+To run the ELS Navigator GUI with the built-in test environment without building:
+
+ 1. Unpack the latest ELS from the deploy/ .tar.gz or .zip archive file into mock/ :
+     * Unpack only the contents inside the archive root directory ELS/
+        * Open the archive file
+        * Navigate into the ELS/ directory
+        * Highlight the contents
+        * Unpack them into the mock/ directory 
+     * When done there should be mock/bin/ and mock/rt/
+ 2. Goto mock/scripts/<_your O/S, linux/mac or windows_>/
+ 3. Run ```reset.bat``` or ```reset.sh``` that creates a mock/test environment
+ 4. Run ```080-26_Navigator-local.bat``` or ```080-26_Navigator-local.sh```
+
+## Building
+
+To build ELS from sources use Apache ant in the root of the project directory:
+
+ * ```ant -f els.xml``` Builds the ELS default target 'All' into the build/
+    directory and mock/bin/ for testing.
+
+ * ```ant -f els.xml All-Deploy``` Builds the ELS for all platforms into the
+   build/ directory then copies the distribution files to the deploy/ directory used
+   by ELS to check for updates and download the files.
+
+Full deployment builds are done on Linux to capture executable file permissions
+correctly. The Windows installer .exe is then built on Windows.
+
+In IntelliJ most/all Run configurations execute the els.xml _stamp_ ant target.
+
+The changes.html file is edited in the 'build' directory between deployments.
+
+The docs/ directory contains the configuration and pages for the ELS user site.
+
+## Developer Tips
+
+ 1. Various places in the code have several distinct sections, e.g. case statements and
+    initialization segments. In many of those places each "section" may be found by
+    searching for:  `````// ---`````
+    <br/><br/>
+ 2. Communications time-out handling and the many changes those areas have gone through
+   made finding the code locations more important. To find the relevant code locations
+   search for:  ```time-out```
+   <br/><br/>
+ 3. The locations that handle the internal heartbeat for remote connections can be found
+    by searching the code for: ```ping```
+    <br/><br/>
+ 4. IntelliJ can be configured with additional To Do markers. In addition to those included
+    in the IDE the ELS project also uses: 
+      * QUESTION case-sensitive
+      * IDEA case-sensitive
+      * ISSUE case-sensitive
+      * LEFTOFF case-sensitive, where we stopped for the nightdaynight
+      * TEST case-sensitive
+        <br/><br/>
+ 5. Debugging event actions with GUI controls like a combobox can cause the desktop to
+   appear to be locked-up. It is a conflict between the application and the IDE. To avoid
+   that issue add "-Dsun.awt.disablegrab=true" to the VM arguments.
+   See also: https://intellij-support.jetbrains.com/hc/en-us/community/posts/206248729-Tip-Avoid-frozen-X-when-debugging-an-UI
+    <br/><br/>
+ 6. The project is intended to work using relative paths and tries to avoid fully-qualified paths
+   in JSON and configuration. However, if debugging from a directory other than ./mock/ is needed the
+   JetBrains Run/Debug Configuration -Dlog4j.configurationFile= property must be changed to use a
+   fully-qualified path, example: -Dlog4j.configurationFile=/home/acme/corionis/ELS/lib/log4j2.xml
+
+## Contributing
+
+ELS has significant potential. There are ideas going to Version 7 which
+have been written-up in Milestones.
+
+Will be looking for one or more enthusiastic contributors to eventually take-over this project
+and carry it into the future. I'm a retired near 50-year engineer and scientist. ELS is a project of
+need and passion for cool tools and making neat stuff. Would love to find others who feel the
+same way.
+
+## Consulting
+
+If you would like help on your project leveraging ELS contact me by commenting on the 
+latest "General" Discussion item.

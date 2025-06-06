@@ -1,1 +1,1 @@
-See the [ELS Discussions](/GrokSoft/ELS/discussions) and join the conversation
+See the [ELS Discussions](/Corionis/ELS/discussions) and join the conversation
