@@ -2,7 +2,7 @@
 
 # Corionis ELS : Entertainment Library Synchronizer
 
-_**Beta Release**_
+_**Release 4.0**_
 
 ELS may be used in a variety of ways. Some ideas are:
 
