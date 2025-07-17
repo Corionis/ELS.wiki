@@ -1,5 +1,5 @@
 
-## Version 4.0 Beta
+## Version 4.0 Release
 
 This major release 4.0 of ELS adds the ELS Navigator desktop application and a variety of related enhancements and changes.
 
