@@ -2,6 +2,18 @@
 
 # Corionis ELS : Entertainment Library Synchronizer
 
+_**Release 4.1**_
+
+Added:
+ * Tools, Archiver to compress a list of Origins, e.g. log and runtime data files.
+ * Tools, Cleanup to remove aged files.
+ * System, Email Servers to define outgoing SMTP server(s) for notification emails.
+ * HTML and text Mismatches and What's New files.
+ * Email options in Libraries, General with selections for what emails to receive.
+ * A "match dates" option in Libraries, Bibliography.
+ * Whitelist/blacklist checking to the sftp component.
+ * Various bug fixes.
+
 _**Release 4.0**_
 
 ELS may be used in a variety of ways. Some ideas are:
