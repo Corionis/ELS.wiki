@@ -123,6 +123,11 @@ Options are case-sensitive.
   when executing a Job in the foreground. 
 
 
+* ``-M|--email [email server]`` : To specify which Email Server to use for Mismatches,
+  What's New and fault emails. If not defined the Default Email Server in Preferences
+  is used for fault emails only, no Mismatches or What's New will be sent.
+
+
 * ``-m | --mismatches [file]`` : Mismatches output list of differences during a
   back-up operation
 
